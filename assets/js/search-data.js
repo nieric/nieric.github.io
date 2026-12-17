@@ -83,7 +83,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6E%69%65%72%69%63@%63%68%61%6C%6D%65%72%73.%73%65", "_blank");
+          window.open("mailto:%65%72%69%63.%6E%69%6C%73%73%6F%6E@%70%6F%6C%79%74%65%63%68%6E%69%71%75%65.%65%64%75", "_blank");
         },
       },{
         id: 'social-github',
@@ -132,7 +132,7 @@ ninja.data = [{
         title: 'Work',
         section: 'Socials',
         handler: () => {
-          window.open("https://research.chalmers.se/en/person/nieric", "_blank");
+          window.open("https://portail.polytechnique.edu/cpht/eric-nilsson", "_blank");
         },
       },{
       id: 'light-theme',
